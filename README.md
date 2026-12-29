@@ -2,7 +2,7 @@
 
 **Three views of home. One quiet orbit.**
 
-[Watch the accelerated tour · 动态预览](orbit.gif) · [Feedback template · 反馈模板](.github/ISSUE_TEMPLATE/feedback.md)
+[**Launch Orbit · 在线体验**](https://j20213003123-gif.github.io/SkyShift/) · [Offline ZIP · 离线下载](https://github.com/j20213003123-gif/SkyShift/archive/refs/heads/main.zip) · [Accelerated tour · 动态预览](orbit.gif) · [Feedback · 反馈](https://github.com/j20213003123-gif/SkyShift/issues/new/choose)
 
 ![Earth from the orbital observatory](preview.jpg)
 
