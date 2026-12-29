@@ -1,4 +1,8 @@
-# SkyShift / Orbit
+# <img src="mark.svg" width="36" alt=""> SkyShift / Orbit
+
+**Three views of home. One quiet orbit.**
+
+[Watch the accelerated tour · 动态预览](orbit.gif) · [Feedback template · 反馈模板](.github/ISSUE_TEMPLATE/feedback.md)
 
 ![Earth from the orbital observatory](preview.jpg)
 
@@ -10,4 +14,4 @@ Watch a modular spacecraft cross Earth's limb, trace the edge of night or follow
 
 ## Credits
 
-Original JavaScript and HTML are distributed under the [MIT license](LICENSE). Textures © Solar System Scope (INOVE), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [individual sources, hashes and changes](assets/orbit-CREDITS.md). textures.js stores the original maps as Base64. The preview, posters and baked renders reproject and light the maps, with compositing and an original spacecraft. We offer the bundled render images and preview under CC BY 4.0 with credit to SkyShift and Solar System Scope. Keep these notices in redistributions.
+Original JavaScript and HTML are distributed under the [MIT license](LICENSE). Textures © Solar System Scope (INOVE), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [individual sources, hashes and changes](assets/orbit-CREDITS.md). The web player loads maps by scene. For offline use, textures.js stores the original maps as Base64. The time-compressed animated tour, preview, posters and baked renders reproject and light the maps, with compositing and an original spacecraft. We offer the bundled render images, animated tour and preview under CC BY 4.0 with credit to SkyShift and Solar System Scope. Keep these notices in redistributions.

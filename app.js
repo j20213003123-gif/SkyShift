@@ -40,4 +40,11 @@ window.onkeydown=e=>{
  if(e.key==='Escape')document.body.classList.remove('hide')
 }
 function clock(){document.querySelector('time').textContent=new Date().toTimeString().slice(0,5)}
-clock();setInterval(clock,10000);jump(0)
+clock();setInterval(clock,10000)
+if(location.protocol==='file:'){
+ const loader=document.createElement('script')
+ loader.onload=()=>jump(0)
+ loader.onerror=()=>jump(0)
+ loader.src='textures.js'
+ document.body.append(loader)
+}else jump(0)
